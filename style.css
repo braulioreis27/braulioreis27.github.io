@@ -240,6 +240,19 @@ body {
   color: var(--accent);
 }
 
+.btn-outline {
+  background: transparent;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+}
+
+.btn-outline:hover {
+  background: var(--accent);
+  color: white;
+  box-shadow: 0 4px 20px rgba(108, 99, 255, 0.3);
+  transform: translateY(-1px);
+}
+
 .hero-social {
   display: flex;
   gap: 16px;
